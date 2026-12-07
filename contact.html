@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Balaji Clothes Store</title>
+    <script>
+        (function () {
+            var theme = 'light';
+            try {
+                var saved = localStorage.getItem('balaji-theme');
+                if (saved === 'dark' || saved === 'light') { theme = saved; }
+                else if (window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches) { theme = 'dark'; }
+            } catch (e) {}
+            document.documentElement.setAttribute('data-theme', theme);
+        })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <header>
+        <div class="navbar">
+            <a href="index.html" class="logo"><i class="fa-solid fa-shirt"></i> Balaji <span>Clothes Store</span></a>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="divisions.html">Divisions</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="contact.html" class="active" aria-current="page">Contact</a></li>
+            </ul>
+            <div class="auth-btn-group">
+                <button type="button" id="themeToggle" class="theme-toggle" aria-label="Switch to dark mode"><i class="fa-solid fa-moon"></i></button>
+                <a href="login.html" class="btn btn-outline">Login</a>
+                <a href="register.html" class="btn btn-primary">Register</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+
+        <section class="section">
+            <h2 class="page-title">Contact Store Management</h2>
+            <p class="page-sub">Send a stock inquiry or a support request.</p>
+            <div class="form-container wide">
+                <form action="#" method="POST" novalidate data-validate data-success="Message sent. We will get back to you soon.">
+                    <div class="form-alert" role="alert"></div>
+                    <div class="form-group">
+                        <label for="c-name">Your Name</label>
+                        <input id="c-name" type="text" class="form-control" data-label="Name">
+                        <div class="error-text"></div>
+                    </div>
+                    <div class="form-group">
+                        <label for="c-email">Email Address</label>
+                        <input id="c-email" type="email" class="form-control" data-label="Email">
+                        <div class="error-text"></div>
+                    </div>
+                    <div class="form-group">
+                        <label for="c-msg">Message / Stock Inquiry</label>
+                        <textarea id="c-msg" class="form-control" rows="4" data-label="Message"></textarea>
+                        <div class="error-text"></div>
+                    </div>
+                    <button type="submit" class="btn btn-primary" style="width: 100%; padding: 12px;">Send Inquiry</button>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div>
+                <a href="index.html" class="logo" style="margin-bottom: 12px;"><i class="fa-solid fa-shirt"></i> Balaji <span>Clothes Store</span></a>
+                <p>Complete multi-channel apparel and inventory management system.</p>
+            </div>
+            <div>
+                <h4>Navigation</h4>
+                <ul class="footer-links">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="divisions.html">Divisions</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4>System Links</h4>
+                <ul class="footer-links">
+                    <li><a href="login.html">Login</a></li>
+                    <li><a href="register.html">Register</a></li>
+                    <li><a href="contact.html">Contact Support</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 Balaji Clothes Store. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
